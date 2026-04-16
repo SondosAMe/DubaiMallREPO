@@ -1,0 +1,18 @@
+{
+  "name": "dubai-mall-middleware",
+  "version": "1.0.0",
+  "description": "Wrapper API for Dubai Mall store and dining lookups",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
